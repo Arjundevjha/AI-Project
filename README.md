@@ -1,5 +1,7 @@
 # AI Senate Simulator
 
+[![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](https://github.com/the-shop/mitnc/blob/v1.1/LICENSE)
+
 ## Overview
 A full‑stack, browser‑based simulation of a parliamentary senate where AI agents act as senators, judges, and the presiding president.  Users select a set of large language models (LLMs), provide a motion, and watch the debate unfold in real time.
 
